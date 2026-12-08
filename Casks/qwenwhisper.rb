@@ -1,6 +1,6 @@
 cask "qwenwhisper" do
-  version "0.6.2"
-  sha256 "bb20487ff2f39cd59ffe8dba4320b54c1d1cd9b1f86b4f8adefc6cb27eacf96b"
+  version "0.7.0"
+  sha256 "b6a681ed30a02995557526c9e1e861122ba7a3e1316e3e788ce7461c589ea159"
 
   url "https://github.com/hukopo/qwenwishper/releases/download/v#{version}/QwenWhisper-#{version}-macos-arm64.dmg"
   name "QwenWhisper"
